@@ -1,4 +1,3 @@
-/code-oss/
 /dist/
 /VSCode-darwin-*/
 /build/
@@ -10,3 +9,13 @@ node_modules/
 *.mobileprovision
 .DS_Store
 *.log
+
+# Downloaded VSIX contents. The Devflow extension is source.
+/code-oss/extensions/devflow-svelte/
+/code-oss/extensions/devflow-prettier/
+/code-oss/extensions/devflow-basedpyright/
+/code-oss/extensions/devflow-python/
+/code-oss/extensions/devflow-debugpy/
+/code-oss/extensions/devflow-ruff/
+/code-oss/extensions/devflow-clangd/
+/code-oss/extensions/devflow-material-icon-theme/

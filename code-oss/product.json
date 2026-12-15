@@ -1,0 +1,59 @@
+{
+	"nameShort": "Devflow",
+	"nameLong": "Devflow IDE",
+	"applicationName": "devflow",
+	"dataFolderName": ".devflow",
+	"sharedDataFolderName": ".devflow-shared",
+	"win32MutexName": "devflow",
+	"licenseName": "MIT",
+	"licenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+	"serverLicenseUrl": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt",
+	"serverGreeting": [],
+	"serverLicense": [],
+	"serverLicensePrompt": "",
+	"serverApplicationName": "devflow-server",
+	"serverDataFolderName": ".devflow-server",
+	"tunnelApplicationName": "devflow-tunnel",
+	"win32DirName": "Devflow IDE",
+	"win32NameVersion": "Devflow IDE",
+	"win32RegValueName": "Devflow",
+	"win32x64AppId": "{{7B061C47-0B41-4D9E-9BB2-9740395186D1}",
+	"win32arm64AppId": "{{91E6AB3F-3B70-4E77-81E8-7D1B4BF36A58}",
+	"win32x64UserAppId": "{{F6927A45-178D-4956-8148-07B480362D44}",
+	"win32arm64UserAppId": "{{4F7254B5-E0B4-4833-A465-A51D825776FD}",
+	"win32AppUserModelId": "Devflow.IDE",
+	"win32ShellNameShort": "Devflow",
+	"win32TunnelServiceMutex": "devflow-tunnelservice",
+	"win32TunnelMutex": "devflow-tunnel",
+	"darwinBundleIdentifier": "local.devflow.ide",
+	"darwinProfileUUID": "179F050A-FE50-4FE0-87F2-E38F7E639C0C",
+	"darwinProfilePayloadUUID": "0C4C0284-CF64-42ED-A6BB-235798690BC6",
+	"linuxIconName": "devflow",
+	"licenseFileName": "LICENSE.txt",
+	"reportIssueUrl": "",
+	"nodejsArtifactFeed": "",
+	"electronArtifactFeed": "",
+	"urlProtocol": "devflow",
+	"builtInExtensions": [
+		{
+			"name": "ms-vscode.js-debug-companion",
+			"version": "1.1.3",
+			"sha256": "7380a890787452f14b2db7835dfa94de538caf358ebc263f9d46dd68ac52de93",
+			"repo": "https://github.com/microsoft/vscode-js-debug-companion"
+		},
+		{
+			"name": "ms-vscode.js-debug",
+			"version": "1.117.0",
+			"sha256": "854eeb8a785b1f41ba2bd02d7ccd4fdbe10021b61473293973c7e96d036c7fb8",
+			"repo": "https://github.com/microsoft/vscode-js-debug"
+		},
+		{
+			"name": "ms-vscode.vscode-js-profile-table",
+			"version": "1.0.10",
+			"sha256": "7361748ddf9fd09d8a2ed1f2a2d7376a2cf9aae708692820b799708385c38e08",
+			"repo": "https://github.com/microsoft/vscode-js-profile-visualizer"
+		}
+	],
+	"builtInExtensionsEnabledWithAutoUpdates": [],
+	"sessionsWindowAllowedExtensions": []
+}
