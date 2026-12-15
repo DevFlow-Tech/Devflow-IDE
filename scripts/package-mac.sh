@@ -6,6 +6,7 @@ version=$(cat VERSION)
 stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
 ditto --norsrc -x -k "dist/Devflow IDE.app.zip" "$stage"
+rm -rf "$stage/__MACOSX"
 app="$stage/Devflow IDE.app"
 codesign --verify --strict --deep "$app"
 [[ $(lipo -archs "$app/Contents/MacOS/Devflow") == arm64 ]]
