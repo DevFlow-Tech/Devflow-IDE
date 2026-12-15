@@ -1,0 +1,27 @@
+name: Mac distribution
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: ./scripts/bootstrap.sh
+      - run: ./scripts/install-dependencies.sh
+      - run: node --test scripts/test-project-dispatch.cjs
+      - run: ./scripts/build-app.sh
+      - run: ./scripts/package-mac.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Devflow-IDE-mac-arm64
+          if-no-files-found: error
+          path: |
+            dist/Devflow-IDE-mac-arm64.dmg
+            dist/SHA256SUMS

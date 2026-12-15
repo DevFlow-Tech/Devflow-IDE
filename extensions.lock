@@ -1,0 +1,8 @@
+svelte 94f0e488c4ea7784b29c4616b1c13ce60989df59bdfcd53dfaf6ad9acfe07a57 https://open-vsx.org/api/svelte/svelte-vscode/110.3.0/file/svelte.svelte-vscode-110.3.0.vsix
+prettier fb730ea4306d09cdc0a3aaa9e9baae28058cc97a4fbfce8b056b377a0639a9fe https://open-vsx.org/api/esbenp/prettier-vscode/12.4.0/file/esbenp.prettier-vscode-12.4.0.vsix
+basedpyright 23272e8fb117cd1c1582fa64d0a5daddd370dab2f6d439c6e2886a204c52e86a https://open-vsx.org/api/detachhead/basedpyright/1.39.9/file/detachhead.basedpyright-1.39.9.vsix
+python 232aeafb01f069824fdd92d3e628c1c442bbcfa1d3cc945ff97076340bb2b4a6 https://open-vsx.org/api/ms-python/python/2026.4.0/file/ms-python.python-2026.4.0.vsix
+debugpy 3425b5251b0f0642b569e64397effe72ab141d138abd966b567041baa5609b4b https://open-vsx.org/api/ms-python/debugpy/darwin-arm64/2026.6.0/file/ms-python.debugpy-2026.6.0@darwin-arm64.vsix
+ruff 652cf695fbe11c4bcae85432b3baf70f8bc2520dc13bbc5dd95b3600c8b1f227 https://open-vsx.org/api/charliermarsh/ruff/darwin-arm64/2026.66.0/file/charliermarsh.ruff-2026.66.0@darwin-arm64.vsix
+clangd 32030694fa6c0ef438f4e4219f84677cd32f603c7faa4c71a283efc1f5b51751 https://open-vsx.org/api/llvm-vs-code-extensions/vscode-clangd/0.6.0/file/llvm-vs-code-extensions.vscode-clangd-0.6.0.vsix
+material-icon-theme ade9adefe3909cea92aed52850ddd00975d1dc1b62fe558831f6fb8b88f7c3ce https://github.com/material-extensions/vscode-material-icon-theme/releases/download/v5.37.0/material-icon-theme-5.37.0.vsix

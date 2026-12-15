@@ -1,0 +1,56 @@
+{
+  "product": {
+    "name": "Devflow IDE",
+    "shortName": "Devflow",
+    "applicationName": "devflow",
+    "localFirst": true,
+    "telemetry": false,
+    "updates": "disabled"
+  },
+  "surface": {
+    "keep": [
+      "editor",
+      "explorer",
+      "terminal",
+      "sourceControl",
+      "problems",
+      "debug",
+      "commandPalette"
+    ],
+    "remove": [
+      "chat",
+      "agentHost",
+      "mcp",
+      "voice",
+      "agentSessionsWindow",
+      "extensionMarketplace",
+      "accounts",
+      "cloudSync",
+      "telemetry",
+      "recommendations",
+      "promotionalWalkthroughs",
+      "surveys",
+      "issueReporter",
+      "sidebarSearch",
+      "sidebarRunAndDebug"
+    ]
+  },
+  "projects": {
+    "home": "~/Documents",
+    "openHomeOnEmptyStartup": true,
+    "createInHomeByDefault": true
+  },
+  "languages": [
+    "javascript",
+    "typescript",
+    "node",
+    "nextjs",
+    "svelte",
+    "python",
+    "c",
+    "cpp",
+    "html",
+    "css",
+    "json"
+  ]
+}

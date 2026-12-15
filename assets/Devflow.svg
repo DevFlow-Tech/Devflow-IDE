@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+<title>Devflow IDE</title>
+<defs>
+<linearGradient id="fold" x1=".1" y1="1" x2=".9" y2=".2"><stop stop-color="#cfe3b8"/><stop offset="1" stop-color="#69966a"/></linearGradient>
+<radialGradient id="black" cx=".5" cy=".36" r=".68"><stop stop-color="#0b0b0b"/><stop offset="1" stop-color="#010101"/></radialGradient>
+<radialGradient id="mesh" cx=".5" cy=".45" r=".68"><stop stop-color="#202020"/><stop offset=".65" stop-color="#161616"/><stop offset="1" stop-color="#090909"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#black)"/>
+<path stroke="url(#mesh)" stroke-width="2" d="M14 0v512M0 14h512 M58 0v512M0 58h512 M102 0v512M0 102h512 M146 0v512M0 146h512 M190 0v512M0 190h512 M234 0v512M0 234h512 M278 0v512M0 278h512 M322 0v512M0 322h512 M366 0v512M0 366h512 M410 0v512M0 410h512 M454 0v512M0 454h512 M498 0v512M0 498h512"/>
+<g transform="translate(-26 -32) scale(1.1)">
+<path fill="url(#fold)" d="M353 143Q416 180 416 256C416 328 372 382 303 382H180L220 310 311 285Q362 279 375 225Z"/>
+<path fill="#accc9e" d="M372 155Q429 202 412 293Q407 253 374 225Z"/>
+<path fill="#faf6ec" d="M144 130H303Q344 130 373 156Q384 188 375 225Q356 206 312 206H235Q166 206 144 130ZM96 382L126 332Q153 285 213 285H312Q276 294 254 332Q223 376 186 382Z"/>
+</g>
+<rect x="278" y="338" width="163" height="84" rx="20" fill="#b6efc5" stroke="#082f24" stroke-width="8"/>
+<path fill="#082f24" fill-rule="evenodd" d="M305 357H318V403H305ZM327 357H345C378 357 378 403 345 403H327ZM340 368V392H345C361 392 361 368 345 368ZM377 357H413V367H390V375H411V385H390V393H414V403H377Z"/>
+</svg>

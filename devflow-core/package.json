@@ -1,0 +1,186 @@
+{
+	"name": "devflow-core",
+	"displayName": "Devflow Core",
+	"description": "Built-in defaults for the Devflow local development environment.",
+	"version": "1.0.0",
+	"publisher": "devflow",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.132.0"
+	},
+	"main": "./extension.js",
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"categories": [
+		"Other"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"id": "Devflow Obsidian",
+				"label": "Devflow Obsidian",
+				"uiTheme": "vs-dark",
+				"path": "./themes/obsidian-color-theme.json"
+			}
+		],
+		"views": {
+			"devflow-projects": [
+				{
+					"id": "devflow.projectsView",
+					"name": "Projects"
+				}
+			]
+		},
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "devflow-projects",
+					"title": "Projects",
+					"icon": "$(project)"
+				}
+			]
+		},
+		"commands": [
+			{
+				"command": "devflow.newProject",
+				"title": "New project",
+				"category": "Devflow",
+				"icon": "$(new-folder)"
+			},
+			{
+				"command": "devflow.openProject",
+				"title": "Open project",
+				"category": "Devflow",
+				"icon": "$(folder-opened)"
+			},
+			{
+				"command": "devflow.openProjectItem",
+				"title": "Open folder",
+				"category": "Devflow",
+				"icon": "$(folder-opened)"
+			},
+			{
+				"command": "devflow.showProjects",
+				"title": "Projects",
+				"category": "Devflow",
+				"icon": "$(project)"
+			},
+			{
+				"command": "devflow.refreshProjects",
+				"title": "Refresh projects",
+				"category": "Devflow",
+				"icon": "$(refresh)"
+			},
+			{
+				"command": "devflow.showFiles",
+				"title": "Files",
+				"category": "Devflow",
+				"icon": "$(files)"
+			},
+			{
+				"command": "devflow.showGit",
+				"title": "Git",
+				"category": "Devflow",
+				"icon": "$(source-control)"
+			}
+		],
+		"keybindings": [
+			{
+				"command": "workbench.action.terminal.sendSequence",
+				"key": "cmd+z",
+				"when": "terminalFocus",
+				"args": {
+					"text": "\u001f"
+				}
+			}
+		],
+		"menus": {
+			"view/title": [
+				{
+					"command": "devflow.newProject",
+					"when": "view == devflow.projectsView",
+					"group": "navigation@1"
+				},
+				{
+					"command": "devflow.openProject",
+					"when": "view == devflow.projectsView",
+					"group": "other@1"
+				},
+				{
+					"command": "devflow.refreshProjects",
+					"when": "view == devflow.projectsView",
+					"group": "other@2"
+				}
+			],
+			"view/item/context": [
+				{
+					"command": "devflow.openProjectItem",
+					"when": "view == devflow.projectsView && viewItem == devflowProject",
+					"group": "inline"
+				}
+			],
+			"menubar/file": [
+				{
+					"command": "devflow.newProject",
+					"group": "1_new@1"
+				},
+				{
+					"command": "devflow.openProject",
+					"group": "1_new@2"
+				}
+			]
+		},
+		"configurationDefaults": {
+			"workbench.colorTheme": "Devflow Obsidian",
+			"workbench.preferredDarkColorTheme": "Devflow Obsidian",
+			"breadcrumbs.enabled": false,
+			"chat.disableAIFeatures": true,
+			"chat.agent.enabled": false,
+			"diffEditor.experimental.useTrueInlineView": false,
+			"diffEditor.renderIndicators": false,
+			"diffEditor.renderSideBySide": false,
+			"diffEditor.wordWrap": "on",
+			"explorer.openEditors.visible": 0,
+			"extensions.ignoreRecommendations": true,
+			"extensions.showRecommendationsOnlyOnDemand": true,
+			"terminal.integrated.initialHint": false,
+			"terminal.integrated.cursorBlinking": true,
+			"terminal.integrated.cursorStyle": "line",
+			"terminal.integrated.lineHeight": 1.15,
+			"terminal.integrated.smoothScrolling": true,
+			"window.commandCenter": false,
+			"workbench.activityBar.iconClickBehavior": "focus",
+			"workbench.activityBar.location": "hidden",
+			"workbench.editor.showTabs": "multiple",
+			"workbench.experimental.modernUI": true,
+			"workbench.iconTheme": "material-icon-theme",
+			"workbench.list.defaultFindMode": "filter",
+			"workbench.layoutControl.enabled": false,
+			"workbench.secondarySideBar.defaultVisibility": "hidden",
+			"workbench.startupEditor": "none",
+			"workbench.tips.enabled": false,
+			"[javascript][javascriptreact][typescript][typescriptreact][json][jsonc][css][scss][html]": {
+				"editor.defaultFormatter": "esbenp.prettier-vscode",
+				"editor.formatOnSave": true
+			},
+			"[svelte]": {
+				"editor.defaultFormatter": "svelte.svelte-vscode",
+				"editor.formatOnSave": true
+			},
+			"[python]": {
+				"editor.defaultFormatter": "charliermarsh.ruff",
+				"editor.formatOnSave": true,
+				"editor.codeActionsOnSave": {
+					"source.fixAll.ruff": "explicit",
+					"source.organizeImports.ruff": "explicit"
+				}
+			},
+			"[c][cpp]": {
+				"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+			},
+			"clangd.path": "/usr/bin/clangd",
+			"basedpyright.analysis.typeCheckingMode": "standard"
+		}
+	}
+}

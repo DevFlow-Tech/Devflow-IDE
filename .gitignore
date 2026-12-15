@@ -1,0 +1,12 @@
+/code-oss/
+/dist/
+/VSCode-darwin-*/
+/build/
+node_modules/
+.env*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+.DS_Store
+*.log
