@@ -13,6 +13,20 @@ A local-first editor for Apple silicon Macs, built on [Code OSS](https://github.
 
 Language runtimes, compilers and Git may require separate installation. The Projects view may request access to Documents. Open only projects you trust.
 
+## Explore the source
+
+The complete editor lives in [code-oss/](code-oss/). Devflow changes are checked in alongside the code they modify. You can read and edit them immediately after cloning.
+
+| Area | Source |
+| --- | --- |
+| Devflow projects, commands and theme | [Devflow Core](code-oss/extensions/devflow-core/) |
+| Workbench defaults and feature selection | [Devflow contribution](code-oss/src/vs/workbench/contrib/devflow/browser/devflow.contribution.ts) and [desktop entry point](code-oss/src/vs/workbench/workbench.desktop.main.ts) |
+| Editor, layout and terminal | [Editor](code-oss/src/vs/editor/), [window components](code-oss/src/vs/workbench/browser/parts/), [terminal](code-oss/src/vs/workbench/contrib/terminal/) |
+| Product identity and packaging | [Product settings](code-oss/product.json), [artwork](assets/), [Mac scripts](scripts/) |
+| Built-in extensions and CLI | [Extensions](code-oss/extensions/), [Rust CLI](code-oss/cli/) |
+
+The tree includes upstream tools and features that the Mac build excludes. The [v1.0.0 tag](https://github.com/DevFlow-Tech/Devflow-IDE/tree/v1.0.0) preserves the original patch-based layout for anyone rebuilding that release.
+
 ## Build from source
 
 Use an Apple silicon Mac with Xcode Command Line Tools, Git, Python 3 and Node.js 24.18.0 (including npm). Allow space for the editor checkout and native dependencies.
@@ -27,9 +41,9 @@ node --test scripts/test-project-dispatch.cjs
 ./scripts/package-mac.sh
 ```
 
-The disk image and checksum are in `dist/`. Bootstrap fetches the Microsoft commit in `UPSTREAM`, applies `devflow.patch`, copies the Devflow extension and icon, and verifies all eight VSIX downloads against `extensions.lock`. Use a fresh directory for each bootstrap. The engine retains its own Code OSS version for extension compatibility.
+The disk image and checksum are in `dist/`. Run bootstrap once per fresh clone. It downloads eight external language and theme extensions and checks each archive against [extensions.lock](extensions.lock). Building still requires network access for npm packages, Electron and other dependencies. The editor source is already in this repository.
 
-For development run `./scripts/watch.sh`, then `./scripts/run-dev.sh` in another terminal after compilation. Edit the tracked `devflow-core/` sources and sync them into `code-oss/extensions/devflow-core/` before rebuilding. For workbench changes regenerate the patch against UPSTREAM with new files included. Keep credentials, generated dependencies and machine-specific paths out of pull requests. Report security problems privately through GitHub's security reporting feature if enabled. Never include credentials or private project data in issues.
+For development run `./scripts/watch.sh`, then `./scripts/run-dev.sh` in another terminal after compilation. Edit the files in `code-oss/` directly. See [Contributing](CONTRIBUTING.md) for tests and optional upstream updates.
 
 ## License
 
